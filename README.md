@@ -106,11 +106,24 @@ Las principales variables analizadas son:
 Los resultados no demuestran causalidad ni permiten determinar
 por sí solos la eficiencia o rentabilidad de las centrales.
 
+
 ## Publicación del dashboard
 
-Plataforma: Streamlit Community Cloud.
+La aplicación se encuentra publicada en Streamlit Community Cloud
+y está disponible para consulta pública.
 
-El enlace público se incorporará una vez finalizado el despliegue.
+**Enlace al dashboard:**
+
+[Acceder al Global Power Plant Dashboard](https://global-power-plant-dashboard.streamlit.app)
+
+El funcionamiento de la aplicación fue validado mediante pruebas
+de los filtros interactivos, indicadores, visualizaciones,
+descarga de datos en formato CSV, prueba estadística y narrativa
+analítica.
+
+También se verificó el acceso público desde una ventana de
+navegación de incógnito, sin necesidad de iniciar sesión.
+
 
 ## Fuente de datos y licencia
 
