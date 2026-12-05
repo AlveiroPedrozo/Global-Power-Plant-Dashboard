@@ -125,6 +125,14 @@ También se verificó el acceso público desde una ventana de
 navegación de incógnito, sin necesidad de iniciar sesión.
 
 
+## Vista del dashboard publicado
+
+La siguiente imagen presenta la interfaz principal del dashboard
+publicado en Streamlit Community Cloud.
+
+![Vista general del dashboard publicado](dashboard_publicado.png)
+
+
 ## Fuente de datos y licencia
 
 Global Power Plant Database.
